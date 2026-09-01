@@ -258,7 +258,7 @@ export const defaultContent: SiteContent = {
     submitButtonText: "Place Order",
     submittingText: "Placing order…",
     successTitle: "Order received!",
-    successMessage: "Thank you for your order. We will contact you shortly to confirm.",
+    successMessage: "Thank you for your order.",
     errorMessage: "Something went wrong submitting your order. Please try again or call us.",
     requiredFieldError: "This field is required",
     invalidCardError: "Enter a valid card number",

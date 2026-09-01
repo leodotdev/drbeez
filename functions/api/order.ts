@@ -157,6 +157,27 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     `Receipt email: ${email || "not provided"}`,
   ].join("\n");
 
+  // Customer-facing confirmation. No card details beyond the last 4 digits.
+  const confirmationText = [
+    `Hi ${firstName},`,
+    "",
+    "We've received your order of the Dr. Bee Leez Blend. Here's a summary:",
+    "",
+    `Quantity: ${quantity}`,
+    `Subtotal: $${fullPrice.toFixed(2)}`,
+    ...(discount > 0 ? [`Discount (${discountPercent}%): -$${discount.toFixed(2)}`] : []),
+    `Shipping & handling: $${(shipping + HANDLING_FEE).toFixed(2)}`,
+    `Card processing (3%): $${cardFee.toFixed(2)}`,
+    `Total: $${total.toFixed(2)}`,
+    ...(cardNumber.length >= 4 ? [`Card ending in ${cardNumber.slice(-4)}`] : []),
+    "",
+    "Shipping to:",
+    formatAddress(shippingAddress),
+    "",
+    "Thank you for your order!",
+    "— Dr. Bee Leez",
+  ].join("\n");
+
   if (!context.env.RESEND_API_KEY) {
     // On localhost (wrangler pages dev) let the flow succeed without a key so
     // the form can be tested; the order is logged to the wrangler console
@@ -164,6 +185,8 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     const hostname = new URL(context.request.url).hostname;
     if (hostname === "localhost" || hostname === "127.0.0.1") {
       console.log("[TEST MODE — email not sent]\n" + emailText);
+      if (email)
+        console.log("[TEST MODE — customer confirmation not sent]\n" + confirmationText);
       return jsonResponse({ success: true, testMode: true });
     }
     return jsonResponse({ error: "Email is not configured (missing RESEND_API_KEY)" }, 500);
@@ -193,6 +216,31 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
       const detail = await resendResponse.text();
       console.error("Resend error:", resendResponse.status, detail);
       return jsonResponse({ error: "Failed to send order email" }, 502);
+    }
+
+    // Best-effort customer confirmation: never fails the order, and doesn't
+    // delay the response (waitUntil keeps the worker alive until it settles).
+    if (email) {
+      context.waitUntil(
+        fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${context.env.RESEND_API_KEY}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            from: "Dr. Bee Leez Orders <orders@leonardmaurice.com>",
+            to: [email],
+            subject: "We've received your order — Dr. Bee Leez Blend",
+            text: confirmationText,
+          }),
+        })
+          .then(async (response) => {
+            if (!response.ok)
+              console.error("Confirmation email error:", response.status, await response.text());
+          })
+          .catch((error) => console.error("Confirmation email error:", error))
+      );
     }
 
     return jsonResponse({ success: true });
