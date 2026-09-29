@@ -35,6 +35,7 @@ export interface SiteContent {
     proofHeading: string;
     pdfLinkText: string;
     pptxLinkText: string;
+    presentationPdfLinkText: string;
     qtyLabel: string;
     priceLabel: string;
     saveText3Plus: string;
@@ -180,6 +181,7 @@ export const defaultContent: SiteContent = {
     proofHeading: "See the proof!",
     pdfLinkText: "Endorsement and Complete Abstracts of Nutrient Depletion Studies (PDF)",
     pptxLinkText: "Tobacco Smoking: A New Perspective (PPTX)",
+    presentationPdfLinkText: "Tobacco Smoking: A New Perspective (PDF)",
     qtyLabel: "Qty:",
     priceLabel: "Price:",
     saveText3Plus: "Save 10%",
