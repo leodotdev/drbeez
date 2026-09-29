@@ -230,7 +230,7 @@ export default function Hero() {
 
               {/* PPTX Download */}
               <a
-                href="/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_3-8-25.pptx"
+                href="/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pptx"
                 download
                 className="w-full flex items-start gap-2 px-5 py-2.5 border border-charcoal/20 rounded-md text-charcoal font-[450] text-left hover:border-royal-blue hover:text-royal-blue transition-all duration-200"
               >
