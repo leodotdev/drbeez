@@ -228,23 +228,13 @@ export default function Hero() {
                 <span>{content.hero.pdfLinkText}</span>
               </a>
 
-              {/* PPTX Download */}
-              <a
-                href="/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pptx"
-                download
-                className="w-full flex items-start gap-2 px-5 py-2.5 border border-charcoal/20 rounded-md text-charcoal font-[450] text-left hover:border-royal-blue hover:text-royal-blue transition-all duration-200"
-              >
-                <Presentation className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
-                <span>{content.hero.pptxLinkText}</span>
-              </a>
-
-              {/* Presentation PDF Download */}
+              {/* Presentation Download */}
               <a
                 href="/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pdf"
                 download
                 className="w-full flex items-start gap-2 px-5 py-2.5 border border-charcoal/20 rounded-md text-charcoal font-[450] text-left hover:border-royal-blue hover:text-royal-blue transition-all duration-200"
               >
-                <FileText className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
+                <Presentation className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{content.hero.presentationPdfLinkText}</span>
               </a>
             </div>

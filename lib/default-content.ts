@@ -34,7 +34,6 @@ export interface SiteContent {
     paragraph4: string;
     proofHeading: string;
     pdfLinkText: string;
-    pptxLinkText: string;
     presentationPdfLinkText: string;
     qtyLabel: string;
     priceLabel: string;
@@ -180,7 +179,6 @@ export const defaultContent: SiteContent = {
     paragraph4: "Additional studies show a decrease in the number of cigarettes smoked.",
     proofHeading: "See the proof!",
     pdfLinkText: "Endorsement and Complete Abstracts of Nutrient Depletion Studies (PDF)",
-    pptxLinkText: "Tobacco Smoking: A New Perspective (PPTX)",
     presentationPdfLinkText: "Tobacco Smoking: A New Perspective (PDF)",
     qtyLabel: "Qty:",
     priceLabel: "Price:",

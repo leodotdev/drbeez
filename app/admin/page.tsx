@@ -223,18 +223,6 @@ export default function AdminPage() {
                     placeholder="Endorsement and Complete Abstracts..."
                   />
                 </div>
-
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">PowerPoint Link Text</label>
-                  <input
-                    type="text"
-                    value={content.hero.pptxLinkText}
-                    onChange={(e) => updateHero('pptxLinkText', e.target.value)}
-                    className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500"
-                    placeholder="Tobacco Smoking: A New Perspective (PPTX)"
-                  />
-                </div>
-
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">Presentation PDF Link Text</label>
                   <input

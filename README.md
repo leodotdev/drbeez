@@ -38,7 +38,7 @@ You need to add the following assets to the project:
 - **Description**: PDF compilation of research citations and abstracts
 - **Required**: Yes
 
-- **Location**: `/public/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pptx`
+- **Location**: `/public/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pdf`
 - **Description**: Dr. Bieley's comprehensive research presentation (75 slides)
 - **Required**: Yes
 
@@ -50,7 +50,7 @@ mkdir -p public/downloads
 Then add your files:
 - `public/label_for_Dr_Beez_blend.png`
 - `public/downloads/Abstracts_of_Nutrient_Depletion_10-19-18.pdf`
-- `public/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pptx`
+- `public/downloads/Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pdf`
 
 ### 3. Configure Environment Variables
 
@@ -95,7 +95,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
   ├── label_for_Dr_Beez_blend.png  # (YOU NEED TO ADD THIS)
   └── downloads/
       ├── Abstracts_of_Nutrient_Depletion_10-19-18.pdf      # (YOU NEED TO ADD THIS)
-      └── Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pptx  # (YOU NEED TO ADD THIS)
+      └── Powerpoint_Tob_Smoking_New_Perspective_allows_2-24-26.pdf  # (YOU NEED TO ADD THIS)
 ```
 
 ## Page Sections
