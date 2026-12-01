@@ -14,8 +14,11 @@ export default function Header() {
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           {/* Logo/Brand */}
           <div className="flex items-center gap-2">
-            <h2 className="text-royal-blue font-bold text-xl whitespace-nowrap">
-              Dr. Bee Leez Blend
+            <h2 className="text-royal-blue font-bold text-xl">
+              <span className="whitespace-nowrap">Dr. Bee Leez Blend</span>{" "}
+              <span className="font-normal whitespace-nowrap">
+                – created by Dr. Harlan Bieley
+              </span>
             </h2>
           </div>
 
