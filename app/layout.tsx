@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import MetaPixel from "@/components/MetaPixel";
 import SkipLink from "@/components/SkipLink";
+import TrackingNotice from "@/components/TrackingNotice";
 import { I18nProvider } from "@/lib/i18n";
 import { OrderDrawerProvider } from "@/components/OrderDrawer";
 
@@ -52,6 +53,7 @@ export default function RootLayout({
             <SkipLink />
             <Header />
             {children}
+            <TrackingNotice />
           </OrderDrawerProvider>
         </I18nProvider>
       </body>

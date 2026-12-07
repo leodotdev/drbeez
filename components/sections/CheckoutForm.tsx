@@ -3,6 +3,7 @@
 import { ArrowRight, CheckCircle2, ChevronDown, Minus, Plus } from "lucide-react";
 import { useState } from "react";
 import { useI18n } from "@/lib/i18n";
+import { matchCustomer } from "@/lib/meta-pixel";
 import type { SiteContent } from "@/lib/default-content";
 
 // When true, card fields only need to be non-empty so the flow can be
@@ -353,6 +354,14 @@ export default function CheckoutForm() {
       });
 
       if (!response.ok) throw new Error(`Order submission failed: ${response.status}`);
+      matchCustomer({
+        email,
+        firstName,
+        lastName,
+        city: shipping.city,
+        state: shipping.state,
+        zip: shipping.zip,
+      });
       setStatus("success");
     } catch {
       setStatus("error");

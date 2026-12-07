@@ -40,6 +40,12 @@ export const translations: Record<Language, SiteContent> = {
         "Dr. Bee Leez Blend product packaging with patent information and company details",
       ],
     },
+    trackingNotice: {
+      label: "Tracking notice",
+      text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, your name, email, city, state and ZIP code are also sent to Meta in hashed form to match you with a Meta account.",
+      acceptLabel: "OK",
+      optOutLabel: "Opt out",
+    },
     accessibilityStatement: {
       title: "Accessibility Statement",
       complianceTitle: "Our Commitment to Accessibility",
@@ -224,6 +230,12 @@ export const translations: Record<Language, SiteContent> = {
         "Flacon Dr. Bee Leez Blend montrant les instructions de dosage et les avertissements",
         "Emballage du produit Dr. Bee Leez Blend avec les informations de brevet et les coordonnées de l'entreprise",
       ],
+    },
+    trackingNotice: {
+      label: "Avis de suivi",
+      text: "Ce site utilise des cookies et le pixel Meta pour mesurer les visites, les clics et les publicités. Si vous passez commande, vos nom, e-mail, ville, État et code postal sont également transmis à Meta sous forme hachée afin de vous associer à un compte Meta.",
+      acceptLabel: "OK",
+      optOutLabel: "Refuser",
     },
     accessibilityStatement: {
       title: "Déclaration d'accessibilité",
@@ -410,6 +422,12 @@ export const translations: Record<Language, SiteContent> = {
         "Dr. Bee Leez Blend Produktverpackung mit Patentinformationen und Firmendaten",
       ],
     },
+    trackingNotice: {
+      label: "Hinweis zum Tracking",
+      text: "Diese Website verwendet Cookies und das Meta-Pixel, um Besuche, Klicks und Werbung zu messen. Wenn Sie eine Bestellung aufgeben, werden auch Name, E-Mail-Adresse, Stadt, Bundesstaat und Postleitzahl in gehashter Form an Meta übermittelt, um Sie einem Meta-Konto zuzuordnen.",
+      acceptLabel: "OK",
+      optOutLabel: "Ablehnen",
+    },
     accessibilityStatement: {
       title: "Erklärung zur Barrierefreiheit",
       complianceTitle: "Unser Engagement für Barrierefreiheit",
@@ -594,6 +612,12 @@ export const translations: Record<Language, SiteContent> = {
         "Flacone Dr. Bee Leez Blend con istruzioni sul dosaggio e avvertenze",
         "Confezione del prodotto Dr. Bee Leez Blend con informazioni sul brevetto e dettagli aziendali",
       ],
+    },
+    trackingNotice: {
+      label: "Avviso sul tracciamento",
+      text: "Questo sito utilizza cookie e il pixel di Meta per misurare visite, clic e annunci. Se effettui un ordine, anche nome, e-mail, città, stato e CAP vengono inviati a Meta in forma di hash per associarti a un account Meta.",
+      acceptLabel: "OK",
+      optOutLabel: "Rifiuta",
     },
     accessibilityStatement: {
       title: "Dichiarazione di accessibilità",
@@ -780,6 +804,12 @@ export const translations: Record<Language, SiteContent> = {
         "Empaque del producto Dr. Bee Leez Blend con información de patente y datos de la empresa",
       ],
     },
+    trackingNotice: {
+      label: "Aviso de seguimiento",
+      text: "Este sitio utiliza cookies y el píxel de Meta para medir visitas, clics y anuncios. Si realiza un pedido, su nombre, correo electrónico, ciudad, estado y código postal también se envían a Meta en forma de hash para asociarle con una cuenta de Meta.",
+      acceptLabel: "Aceptar",
+      optOutLabel: "Rechazar",
+    },
     accessibilityStatement: {
       title: "Declaración de accesibilidad",
       complianceTitle: "Nuestro compromiso con la accesibilidad",
@@ -964,6 +994,12 @@ export const translations: Record<Language, SiteContent> = {
         "Frasco do Dr. Bee Leez Blend mostrando as instruções de dosagem e advertências",
         "Embalagem do produto Dr. Bee Leez Blend com informações de patente e dados da empresa",
       ],
+    },
+    trackingNotice: {
+      label: "Aviso de rastreamento",
+      text: "Este site usa cookies e o pixel da Meta para medir visitas, cliques e anúncios. Se você fizer um pedido, seu nome, e-mail, cidade, estado e CEP também serão enviados à Meta em formato de hash para associar você a uma conta da Meta.",
+      acceptLabel: "OK",
+      optOutLabel: "Recusar",
     },
     accessibilityStatement: {
       title: "Declaração de Acessibilidade",
@@ -1150,6 +1186,12 @@ export const translations: Record<Language, SiteContent> = {
         "عبوة منتج Dr. Bee Leez Blend مع معلومات براءة الاختراع وتفاصيل الشركة",
       ],
     },
+    trackingNotice: {
+      label: "إشعار التتبع",
+      text: "يستخدم هذا الموقع ملفات تعريف الارتباط وبكسل Meta لقياس الزيارات والنقرات والإعلانات. عند تقديم طلب، يُرسل أيضًا اسمك وبريدك الإلكتروني ومدينتك وولايتك ورمزك البريدي إلى Meta بصيغة مجزأة (hash) لمطابقتك مع حساب على Meta.",
+      acceptLabel: "موافق",
+      optOutLabel: "رفض",
+    },
     accessibilityStatement: {
       title: "بيان إمكانية الوصول",
       complianceTitle: "التزامنا بإمكانية الوصول",
@@ -1334,6 +1376,12 @@ export const translations: Record<Language, SiteContent> = {
         "בקבוק Dr. Bee Leez Blend המציג הוראות מינון ואזהרות",
         "אריזת מוצר Dr. Bee Leez Blend עם מידע על הפטנט ופרטי החברה",
       ],
+    },
+    trackingNotice: {
+      label: "הודעת מעקב",
+      text: "אתר זה משתמש בעוגיות ובפיקסל של Meta למדידת ביקורים, הקלקות ומודעות. בעת ביצוע הזמנה, גם השם, הדוא״ל, העיר, המדינה והמיקוד שלך נשלחים ל-Meta בצורה מגובבת (hash) כדי להתאים אותך לחשבון Meta.",
+      acceptLabel: "אישור",
+      optOutLabel: "סירוב",
     },
     accessibilityStatement: {
       title: "הצהרת נגישות",
@@ -1520,6 +1568,12 @@ export const translations: Record<Language, SiteContent> = {
         "Dr. Bee Leez Blend製品パッケージ - 特許情報と会社情報",
       ],
     },
+    trackingNotice: {
+      label: "トラッキングに関するお知らせ",
+      text: "このサイトでは、訪問、クリック、広告の効果を測定するためにCookieとMetaピクセルを使用しています。ご注文いただくと、お名前、メールアドレス、市、州、郵便番号もハッシュ化してMetaに送信され、Metaアカウントとの照合に使用されます。",
+      acceptLabel: "OK",
+      optOutLabel: "拒否する",
+    },
     accessibilityStatement: {
       title: "アクセシビリティ声明",
       complianceTitle: "アクセシビリティへの取り組み",
@@ -1704,6 +1758,12 @@ export const translations: Record<Language, SiteContent> = {
         "Dr. Bee Leez Blend瓶身显示用量说明和警告",
         "Dr. Bee Leez Blend产品包装，带有专利信息和公司详情",
       ],
+    },
+    trackingNotice: {
+      label: "跟踪声明",
+      text: "本网站使用 Cookie 和 Meta Pixel 来衡量访问、点击和广告效果。如果您下单，您的姓名、电子邮件、城市、州和邮政编码也会以哈希形式发送给 Meta，用于与 Meta 账户进行匹配。",
+      acceptLabel: "确定",
+      optOutLabel: "拒绝",
     },
     accessibilityStatement: {
       title: "无障碍声明",

@@ -11,6 +11,12 @@ export interface SiteContent {
     closeDialog: string;
     productImageAlt: string[];
   };
+  trackingNotice: {
+    label: string;
+    text: string;
+    acceptLabel: string;
+    optOutLabel: string;
+  };
   accessibilityStatement: {
     title: string;
     complianceTitle: string;
@@ -146,6 +152,12 @@ export const defaultContent: SiteContent = {
       "Dr. Bee Leez Blend bottle showing dosage instructions and warnings",
       "Dr. Bee Leez Blend product packaging with patent information and company details",
     ],
+  },
+  trackingNotice: {
+    label: "Tracking notice",
+    text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, your name, email, city, state and ZIP code are also sent to Meta in hashed form to match you with a Meta account.",
+    acceptLabel: "OK",
+    optOutLabel: "Opt out",
   },
   accessibilityStatement: {
     title: "Accessibility Statement",
