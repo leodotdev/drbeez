@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Epilogue, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
+import MetaPixel from "@/components/MetaPixel";
 import SkipLink from "@/components/SkipLink";
 import { I18nProvider } from "@/lib/i18n";
 import { OrderDrawerProvider } from "@/components/OrderDrawer";
@@ -45,6 +46,7 @@ export default function RootLayout({
       <body
         className={`${epilogue.variable} ${inter.variable} antialiased`}
       >
+        <MetaPixel />
         <I18nProvider>
           <OrderDrawerProvider>
             <SkipLink />
