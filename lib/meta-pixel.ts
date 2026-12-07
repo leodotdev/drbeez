@@ -72,3 +72,12 @@ export function matchCustomer(customer: Customer) {
     Object.fromEntries(Object.entries(fields).filter(([, value]) => value))
   );
 }
+
+// Call after matchCustomer so the purchase carries the matching details.
+export function trackPurchase(total: number) {
+  if (getTrackingChoice() === "out") return;
+  window.fbq?.("track", "Purchase", {
+    value: Number(total.toFixed(2)),
+    currency: "USD",
+  });
+}

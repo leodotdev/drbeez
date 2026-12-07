@@ -42,7 +42,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Tracking notice",
-      text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, your name, email, city, state and ZIP code are also sent to Meta in hashed form to match you with a Meta account.",
+      text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, the total is sent to Meta, along with your name, email, city, state and ZIP code in hashed form to match you with a Meta account.",
       acceptLabel: "OK",
       optOutLabel: "Opt out",
     },
@@ -233,7 +233,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Avis de suivi",
-      text: "Ce site utilise des cookies et le pixel Meta pour mesurer les visites, les clics et les publicités. Si vous passez commande, vos nom, e-mail, ville, État et code postal sont également transmis à Meta sous forme hachée afin de vous associer à un compte Meta.",
+      text: "Ce site utilise des cookies et le pixel Meta pour mesurer les visites, les clics et les publicités. Si vous passez commande, le montant total est transmis à Meta, ainsi que vos nom, e-mail, ville, État et code postal sous forme hachée afin de vous associer à un compte Meta.",
       acceptLabel: "OK",
       optOutLabel: "Refuser",
     },
@@ -424,7 +424,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Hinweis zum Tracking",
-      text: "Diese Website verwendet Cookies und das Meta-Pixel, um Besuche, Klicks und Werbung zu messen. Wenn Sie eine Bestellung aufgeben, werden auch Name, E-Mail-Adresse, Stadt, Bundesstaat und Postleitzahl in gehashter Form an Meta übermittelt, um Sie einem Meta-Konto zuzuordnen.",
+      text: "Diese Website verwendet Cookies und das Meta-Pixel, um Besuche, Klicks und Werbung zu messen. Wenn Sie eine Bestellung aufgeben, werden der Gesamtbetrag sowie Name, E-Mail-Adresse, Stadt, Bundesstaat und Postleitzahl in gehashter Form an Meta übermittelt, um Sie einem Meta-Konto zuzuordnen.",
       acceptLabel: "OK",
       optOutLabel: "Ablehnen",
     },
@@ -615,7 +615,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Avviso sul tracciamento",
-      text: "Questo sito utilizza cookie e il pixel di Meta per misurare visite, clic e annunci. Se effettui un ordine, anche nome, e-mail, città, stato e CAP vengono inviati a Meta in forma di hash per associarti a un account Meta.",
+      text: "Questo sito utilizza cookie e il pixel di Meta per misurare visite, clic e annunci. Se effettui un ordine, l'importo totale viene inviato a Meta, insieme a nome, e-mail, città, stato e CAP in forma di hash per associarti a un account Meta.",
       acceptLabel: "OK",
       optOutLabel: "Rifiuta",
     },
@@ -806,7 +806,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Aviso de seguimiento",
-      text: "Este sitio utiliza cookies y el píxel de Meta para medir visitas, clics y anuncios. Si realiza un pedido, su nombre, correo electrónico, ciudad, estado y código postal también se envían a Meta en forma de hash para asociarle con una cuenta de Meta.",
+      text: "Este sitio utiliza cookies y el píxel de Meta para medir visitas, clics y anuncios. Si realiza un pedido, el importe total se envía a Meta, junto con su nombre, correo electrónico, ciudad, estado y código postal en forma de hash para asociarle con una cuenta de Meta.",
       acceptLabel: "Aceptar",
       optOutLabel: "Rechazar",
     },
@@ -997,7 +997,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "Aviso de rastreamento",
-      text: "Este site usa cookies e o pixel da Meta para medir visitas, cliques e anúncios. Se você fizer um pedido, seu nome, e-mail, cidade, estado e CEP também serão enviados à Meta em formato de hash para associar você a uma conta da Meta.",
+      text: "Este site usa cookies e o pixel da Meta para medir visitas, cliques e anúncios. Se você fizer um pedido, o valor total será enviado à Meta, junto com seu nome, e-mail, cidade, estado e CEP em formato de hash para associar você a uma conta da Meta.",
       acceptLabel: "OK",
       optOutLabel: "Recusar",
     },
@@ -1188,7 +1188,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "إشعار التتبع",
-      text: "يستخدم هذا الموقع ملفات تعريف الارتباط وبكسل Meta لقياس الزيارات والنقرات والإعلانات. عند تقديم طلب، يُرسل أيضًا اسمك وبريدك الإلكتروني ومدينتك وولايتك ورمزك البريدي إلى Meta بصيغة مجزأة (hash) لمطابقتك مع حساب على Meta.",
+      text: "يستخدم هذا الموقع ملفات تعريف الارتباط وبكسل Meta لقياس الزيارات والنقرات والإعلانات. عند تقديم طلب، يُرسل المبلغ الإجمالي إلى Meta، مع اسمك وبريدك الإلكتروني ومدينتك وولايتك ورمزك البريدي بصيغة مجزأة (hash) لمطابقتك مع حساب على Meta.",
       acceptLabel: "موافق",
       optOutLabel: "رفض",
     },
@@ -1379,7 +1379,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "הודעת מעקב",
-      text: "אתר זה משתמש בעוגיות ובפיקסל של Meta למדידת ביקורים, הקלקות ומודעות. בעת ביצוע הזמנה, גם השם, הדוא״ל, העיר, המדינה והמיקוד שלך נשלחים ל-Meta בצורה מגובבת (hash) כדי להתאים אותך לחשבון Meta.",
+      text: "אתר זה משתמש בעוגיות ובפיקסל של Meta למדידת ביקורים, הקלקות ומודעות. בעת ביצוע הזמנה, הסכום הכולל נשלח ל-Meta, יחד עם השם, הדוא״ל, העיר, המדינה והמיקוד שלך בצורה מגובבת (hash) כדי להתאים אותך לחשבון Meta.",
       acceptLabel: "אישור",
       optOutLabel: "סירוב",
     },
@@ -1570,7 +1570,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "トラッキングに関するお知らせ",
-      text: "このサイトでは、訪問、クリック、広告の効果を測定するためにCookieとMetaピクセルを使用しています。ご注文いただくと、お名前、メールアドレス、市、州、郵便番号もハッシュ化してMetaに送信され、Metaアカウントとの照合に使用されます。",
+      text: "このサイトでは、訪問、クリック、広告の効果を測定するためにCookieとMetaピクセルを使用しています。ご注文いただくと、合計金額がMetaに送信されます。また、お名前、メールアドレス、市、州、郵便番号もハッシュ化して送信され、Metaアカウントとの照合に使用されます。",
       acceptLabel: "OK",
       optOutLabel: "拒否する",
     },
@@ -1761,7 +1761,7 @@ export const translations: Record<Language, SiteContent> = {
     },
     trackingNotice: {
       label: "跟踪声明",
-      text: "本网站使用 Cookie 和 Meta Pixel 来衡量访问、点击和广告效果。如果您下单，您的姓名、电子邮件、城市、州和邮政编码也会以哈希形式发送给 Meta，用于与 Meta 账户进行匹配。",
+      text: "本网站使用 Cookie 和 Meta Pixel 来衡量访问、点击和广告效果。如果您下单，订单总额会发送给 Meta，您的姓名、电子邮件、城市、州和邮政编码也会以哈希形式一并发送，用于与 Meta 账户进行匹配。",
       acceptLabel: "确定",
       optOutLabel: "拒绝",
     },

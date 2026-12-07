@@ -155,7 +155,7 @@ export const defaultContent: SiteContent = {
   },
   trackingNotice: {
     label: "Tracking notice",
-    text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, your name, email, city, state and ZIP code are also sent to Meta in hashed form to match you with a Meta account.",
+    text: "This site uses cookies and the Meta Pixel to measure visits, clicks and ads. If you place an order, the total is sent to Meta, along with your name, email, city, state and ZIP code in hashed form to match you with a Meta account.",
     acceptLabel: "OK",
     optOutLabel: "Opt out",
   },
